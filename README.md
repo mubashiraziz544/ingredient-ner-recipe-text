@@ -69,7 +69,7 @@ A simple **Gradio** interface was built to demonstrate ingredient extraction int
 
 ## 📊 Project Poster
 This poster summarizes the complete workflow of the project — from problem definition to results. It highlights the use of CRF, BiLSTM-CRF, and BERT-based NER models to extract ingredient entities from unstructured recipe text, along with the dataset, NLP pipeline, evaluation metrics, and key conclusions of the study.
-<img width="450" height="375" alt="Mubashir_page-0001" src="https://github.com/user-attachments/assets/8fae5b55-7f52-4b3f-8681-a888a3bb59a6" />
+<img width="462" height="389" alt="ingredient-ner-recipe" src="https://github.com/user-attachments/assets/8d2b2aa0-e7f1-45a4-a9b5-b257ca6549c6" />
 
 
 
