@@ -67,6 +67,11 @@ Model performance was evaluated using standard entity-level metrics (Precision, 
 A simple **Gradio** interface was built to demonstrate ingredient extraction interactively.
 <img width="1328" height="760" alt="Screenshot 2026-07-17 224025" src="https://github.com/user-attachments/assets/9783737d-9793-4c0c-9840-1412386d4d81" />
 
+## 📊 Project Poster
+This poster summarizes the complete workflow of the project — from problem definition to results. It highlights the use of CRF, BiLSTM-CRF, and BERT-based NER models to extract ingredient entities from unstructured recipe text, along with the dataset, NLP pipeline, evaluation metrics, and key conclusions of the study.
+[Mubashir.pdf](https://github.com/user-attachments/files/30147062/Mubashir.pdf)
+
+
 
 ## ✅ Conclusion
 
